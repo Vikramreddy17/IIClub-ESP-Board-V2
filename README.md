@@ -16,22 +16,40 @@ Last year, I developed a custom PCB for the ESP8266 to handle 5-DOF and 6-DOF se
 ## 📸 3D Renders & PCB Layouts
 
 ### Assembled PCB
-![Assembled PCB](./images/Assembled%20pcb.jpeg)
+<p align="center">
+  <img src="./images/Assembled%20pcb.jpeg" alt="Assembled PCB" width="600"/><br>
+  <em>A fully populated board ready for action, demonstrating the clean layout and accessible headers.</em>
+</p>
 
 ### Front View
-![Front View](./images/Front%20View.jpeg)
+<p align="center">
+  <img src="./images/Front%20View.jpeg" alt="Front View" width="600"/><br>
+  <em>Top side of the PCB, featuring the microcontroller socket, screw terminals, and silkscreen labels.</em>
+</p>
 
 ### Back View
-![Back View](./images/Back%20View.jpeg)
+<p align="center">
+  <img src="./images/Back%20View.jpeg" alt="Back View" width="600"/><br>
+  <em>Bottom side highlighting the high-quality solder mask and component joints.</em>
+</p>
 
 ### 3D Viewer
-![3D Viewer](./images/3D%20Viewer.png)
+<p align="center">
+  <img src="./images/3D%20Viewer.png" alt="3D Viewer" width="600"/><br>
+  <em>A 3D render showing the board layout with modeled components.</em>
+</p>
 
 ### Front Copper Layer (F-Cu)
-![F-Cu PCB](./images/F-Cu%20pcb.png)
+<p align="center">
+  <img src="./images/F-Cu%20pcb.png" alt="F-Cu PCB" width="600"/><br>
+  <em>Front copper trace layout, optimized for power delivery and signal integrity.</em>
+</p>
 
 ### Back Copper Layer (B-Cu)
-![B-Cu PCB](./images/B-Cu%20pcb.png)
+<p align="center">
+  <img src="./images/B-Cu%20pcb.png" alt="B-Cu PCB" width="600"/><br>
+  <em>Back copper routing, showcasing the dedicated pathways for multiple servo connections.</em>
+</p>
 
 ## 🛠️ Open Source Hardware
 I strongly believe in open-source hardware, so all the schematic and layout files are available in this repository within the `Esp_Conn` directory. Feel free to use, modify, and build upon this design for your own projects!
