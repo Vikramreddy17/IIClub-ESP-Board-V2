@@ -17,31 +17,31 @@ Last year, I developed a custom PCB for the ESP8266 to handle 5-DOF and 6-DOF se
 
 ### Assembled PCB
 <p align="center">
-  <img src="./images/Assembled%20pcb.jpeg" alt="Assembled PCB" width="600"/><br>
+  <img src="./images/Assembled%20pcb.jpeg" alt="Assembled PCB" width="400"/><br>
   <em>A fully populated board ready for action, demonstrating the clean layout and accessible headers.</em>
 </p>
 
 ### Front View
 <p align="center">
-  <img src="./images/Front%20View.jpeg" alt="Front View" width="600"/><br>
+  <img src="./images/Front%20View.jpeg" alt="Front View" width="400"/><br>
   <em>Top side of the PCB, featuring the microcontroller socket, screw terminals, and silkscreen labels.</em>
 </p>
 
 ### Back View
 <p align="center">
-  <img src="./images/Back%20View.jpeg" alt="Back View" width="600"/><br>
+  <img src="./images/Back%20View.jpeg" alt="Back View" width="400"/><br>
   <em>Bottom side highlighting the high-quality solder mask and component joints.</em>
 </p>
 
 ### 3D Viewer
 <p align="center">
-  <img src="./images/3D%20Viewer.png" alt="3D Viewer" width="600"/><br>
+  <img src="./images/3D%20Viewer.png" alt="3D Viewer" width="400"/><br>
   <em>A 3D render showing the board layout with modeled components.</em>
 </p>
 
 ### Front Copper Layer (F-Cu)
 <p align="center">
-  <img src="./images/F-Cu%20pcb.png" alt="F-Cu PCB" width="600"/><br>
+  <img src="./images/F-Cu%20pcb.png" alt="F-Cu PCB" width="400"/><br>
   <em>Front copper trace layout, optimized for power delivery and signal integrity.</em>
 </p>
 
